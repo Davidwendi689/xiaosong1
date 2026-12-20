@@ -1,0 +1,9 @@
+node_modules/
+dist/
+releases/
+.DS_Store
+.env
+xiaosong.env
+daisy.env
+*.log
+assets/models/*.bin
